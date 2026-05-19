@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.next/
+out/
+build/
+
+# AI Models & Temp Files (CRITICAL)
+data/
+outputs/
+samanantar_subset/
+web/backend/temp_uploads/
+web/backend/outputs/
+models/
+*.mp3
+*.wav
+*.pt
+*.bin
+*.h5
+
+# OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

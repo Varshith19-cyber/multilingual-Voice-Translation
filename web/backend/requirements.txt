@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+librosa
+torch
+transformers
+gtts
+numpy
+openai-whisper
